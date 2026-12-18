@@ -3,11 +3,13 @@ h2 {
     font-family: 'Tahoma', sans-serif;
     color: #1b4f72;
 }
+
 .schedule > li {
     font-weight: 700;
     color: #1b4f72;
 }
- ul > li {
-    font-weight: initial;
-    color: initial 
+
+.schedule > li > ul {
+    font-weight: 400;
+    color: #3d3d3d;
 }
